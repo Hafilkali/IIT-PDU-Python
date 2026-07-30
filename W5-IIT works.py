@@ -52,10 +52,10 @@ print(num**2)
 
 
 
-# ##### Write a function that converts Celsius to Fahrenheit.(c * 9/5) + 32)
-# c=int(input("Enter Celsius amount: "))
-# f=(c*9/5)+32
-# print("Fahrenheit:",f)
+#Write a function that converts Celsius to Fahrenheit.(c * 9/5) + 32)
+c=int(input("Enter Celsius amount: "))
+f=(c*9/5)+32
+print("Fahrenheit:",f)
 
 # In[33]:
 
